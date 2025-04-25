@@ -3,3 +3,5 @@
 - Practice patching in Ghidra/x64dbg
 - Understand static vs dynamic RE
 - Join communities: r/ReverseEngineering, Guided Hacking Discord
+
+You're suppose to know binary analysis, web vulnerabilities, and common algorithm math before you go to one. If you go there just knowing how to use Kali tools you won't make it past one challenge
