@@ -1,6 +1,7 @@
 ## 8. Practice Platforms
 - picoCTF — https://picoctf.org/
 - picoGYM — https://robgillen.com/study/ctf/pico/picoctf.html
+- picoPrimer — https://primer.picoctf.org/
 - Hack The Box — https://hackthebox.com/
 - Pwnable.kr — http://pwnable.kr/
 - Reversing.kr — http://reversing.kr/
