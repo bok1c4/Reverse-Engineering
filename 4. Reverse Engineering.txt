@@ -1,0 +1,12 @@
+https://repo.zenk-security.com/Reversing%20.%20cracking/Practical%20Reverse%20Engineering.pdf - Reverse Engineering Book
+https://malwareunicorn.org/#/workshops - Reverse Engineering Exercises
+
+## 4. Tools to Learn
+- Ghidra
+- IDA Free / IDA Pro
+- x64dbg
+- OllyDbg (32-bit)
+- Radare2 / Cutter
+- Cheat Engine (for game hacking)
+- Binary Ninja (optional, paid)
+- Sysinternals Suite (ProcMon, etc.)

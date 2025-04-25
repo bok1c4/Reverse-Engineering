@@ -1,0 +1,5 @@
+## 🧠 Bonus Resources
+- The IDA Pro Book — Chris Eagle
+- Hacking: The Art of Exploitation — Jon Erickson
+- Gray Hat Hacking Series
+- How2Heap — https://github.com/shellphish/how2heap

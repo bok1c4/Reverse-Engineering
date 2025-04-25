@@ -1,0 +1,7 @@
+## 8. Practice Platforms
+- picoCTF — https://picoctf.org/
+- Hack The Box — https://hackthebox.com/
+- Pwnable.kr — http://pwnable.kr/
+- Reversing.kr — http://reversing.kr/
+- Crackmes.one — https://crackmes.one/
+- Root Me — https://www.root-me.org/en/

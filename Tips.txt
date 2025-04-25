@@ -1,0 +1,5 @@
+## ✅ Pro Tips
+- Learn PE and ELF formats
+- Practice patching in Ghidra/x64dbg
+- Understand static vs dynamic RE
+- Join communities: r/ReverseEngineering, Guided Hacking Discord

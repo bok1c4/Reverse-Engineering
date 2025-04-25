@@ -1,0 +1,2 @@
+Book - https://pacman128.github.io/static/pcasm-book.pdf
+Course - https://apps.p.ost2.fyi/learning/course/course-v1:OpenSecurityTraining2+Arch1001_x86-64_Asm+2021_v1/home

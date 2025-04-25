@@ -1,0 +1,4 @@
+## 7. OS Internals & APIs
+- Windows Internals — Mark Russinovich
+- Windows via C/C++ — Jeffrey Richter
+- Linux From Scratch — http://www.linuxfromscratch.org/
